@@ -1,0 +1,21 @@
+{
+  "name": "webserver",
+  "version": "0.2.0",
+  "description": "Servidor Web",
+  "keywords": [
+    "javascript",
+    "node",
+    "express",
+    "hsb"
+  ],
+  "license": "ISC",
+  "author": "Roberto Salazar Marquez",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "node app"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
